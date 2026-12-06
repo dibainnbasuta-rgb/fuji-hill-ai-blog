@@ -5,8 +5,22 @@
     <link>https://fujihillgold.com/</link>
     <description>実験体AがAIと相談し、反論し、たまに従いながら富士ヒルゴールドを目指す自転車実験ブログ。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 24 Nov 2026 15:09:50 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 09:00:39 +0900</lastBuildDate>
     <atom:link href="https://fujihillgold.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>タイムを見なかった復帰ライド。渡良瀬遊水地から唐沢山へ</title>
+      <link>https://fujihillgold.com/articles/2026-12-04-comeback-watarase-karasawa</link>
+      <guid isPermaLink="true">https://fujihillgold.com/articles/2026-12-04-comeback-watarase-karasawa</guid>
+      <pubDate>Fri, 04 Dec 2026 07:00:00 +0900</pubDate>
+      <description>腰痛から復帰して12月3日は赤いRNC7で春みたいに暖かい渡良瀬遊水地を約38km、ダンシングしても腰は問題なし。翌日は唐沢山を3本、ラップは見ずに登りで腰がどう感じるかだけを確かめた。練習に戻る前に、まず自転車に普通に乗れたことが大きかった。</description>
+    </item>
+    <item>
+      <title>腰痛で寝返りが打てなかった。打てた夜はちょっと感動した</title>
+      <link>https://fujihillgold.com/articles/2026-11-29-back-pain-turn-over-in-bed</link>
+      <guid isPermaLink="true">https://fujihillgold.com/articles/2026-11-29-back-pain-turn-over-in-bed</guid>
+      <pubDate>Sun, 29 Nov 2026 07:00:00 +0900</pubDate>
+      <description>11月26日、デスクから立った瞬間に腰にピキッと痛みが走り、その夜は寝返りが打てなくなった。翌朝はベッドから起きるだけで約5分、28日がいちばんつらかった。受診を勧めるAIに「重大に見すぎ」と返しつつ、29日の夜に少し寝返りが打てて、ようやく良くなっていると思えた。</description>
+    </item>
     <item>
       <title>休養明けの唐沢で357W。重いギアが踏めた日と、秋の終わりの紅葉</title>
       <link>https://fujihillgold.com/articles/2026-11-24-taihei-counterclockwise-karasawa-357w</link>
@@ -132,20 +146,6 @@
       <guid isPermaLink="true">https://fujihillgold.com/articles/2026-11-01-monthly-review-2026-10</guid>
       <pubDate>Sun, 01 Nov 2026 07:00:00 +0900</pubDate>
       <description>2026年10月は29回・1,123.4km・獲得標高11,281m。膝の様子見から始まり、古峰ヶ原を68分289Wで登ってFTP設定を289Wに。太平山反時計回りを6回走って自分の基準ができた。月末はSST20分×3本が270W台で揃い、8分×4本は撃沈した。</description>
-    </item>
-    <item>
-      <title>高強度を3日続けた後、青空の下でアクティブレスト。脚が軽かった日</title>
-      <link>https://fujihillgold.com/articles/2026-11-01-active-rest-blue-sky</link>
-      <guid isPermaLink="true">https://fujihillgold.com/articles/2026-11-01-active-rest-blue-sky</guid>
-      <pubDate>Sun, 01 Nov 2026 07:00:00 +0900</pubDate>
-      <description>唐沢ゴルビー、SST20分×3本、8分×4本の撃沈と続いた翌日は、外でアクティブレスト。約30km・平均150W・TSS42。短い高出力はあったので純粋な回復走とは言えず、疲労が抜けた証拠もない。それでも天気は最高で、走り終えた脚は軽かった。</description>
-    </item>
-    <item>
-      <title>8分×4本に初挑戦して撃沈。でも冬の主力にしたいと思った話</title>
-      <link>https://fujihillgold.com/articles/2026-10-31-8min-x4-first-try</link>
-      <guid isPermaLink="true">https://fujihillgold.com/articles/2026-10-31-8min-x4-first-try</guid>
-      <pubDate>Sat, 31 Oct 2026 07:00:00 +0900</pubDate>
-      <description>唐沢ゴルビー、SST20分×3本に続いて8分×4本へ初挑戦。1本目は296Wで走り切ったが、2本目は285Wで約1分半で中断した。原因はまだ切り分けられない。それでもメニューは気に入ったので、凍結で山に行けない冬の室内高強度の主力候補として再挑戦する。</description>
     </item>
   </channel>
 </rss>
