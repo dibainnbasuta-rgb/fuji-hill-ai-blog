@@ -5,8 +5,15 @@
     <link>https://fujihillgold.com/</link>
     <description>実験体AがAIと相談し、反論し、たまに従いながら富士ヒルゴールドを目指す自転車実験ブログ。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 06 Dec 2026 09:00:39 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 09:11:03 +0900</lastBuildDate>
     <atom:link href="https://fujihillgold.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>1週間ぶりの高強度。それでも332Wは出た――腰痛明けの太平・琴平・唐沢</title>
+      <link>https://fujihillgold.com/articles/2026-12-05-taihei-counterclockwise-after-back-pain</link>
+      <guid isPermaLink="true">https://fujihillgold.com/articles/2026-12-05-taihei-counterclockwise-after-back-pain</guid>
+      <pubDate>Sat, 05 Dec 2026 07:00:00 +0900</pubDate>
+      <description>腰痛明け、強度を上げないつもりで走った太平山反時計回り。太平山は約7分・332W、琴平峠は約15分・302Wと休養前とほぼ同じ。心拍も170bpmまで上がった。最後の唐沢山は腰を考えてあえて227Wに抑えた。翌日には腰に張りが残り、完全復活と言うにはまだ早い。</description>
+    </item>
     <item>
       <title>タイムを見なかった復帰ライド。渡良瀬遊水地から唐沢山へ</title>
       <link>https://fujihillgold.com/articles/2026-12-04-comeback-watarase-karasawa</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://fujihillgold.com/articles/2026-11-02-sst-20x3-274-280-280w</guid>
       <pubDate>Mon, 02 Nov 2026 07:00:00 +0900</pubDate>
       <description>ローラーでSST20分×3本。270W台の維持を狙ったら274・280・280W。10月27日や30日より出力が高いのに、メニュー中の余裕は大きく、終わった後のダメージも少なかった。前日の軽いライドや慣れの可能性はあるが、理由は言い切らず、280W前後の再現性を見ていく。</description>
-    </item>
-    <item>
-      <title>2026年10月まとめ。古峰ヶ原でFTP289W、太平山反時計回りが基準に</title>
-      <link>https://fujihillgold.com/articles/2026-11-01-monthly-review-2026-10</link>
-      <guid isPermaLink="true">https://fujihillgold.com/articles/2026-11-01-monthly-review-2026-10</guid>
-      <pubDate>Sun, 01 Nov 2026 07:00:00 +0900</pubDate>
-      <description>2026年10月は29回・1,123.4km・獲得標高11,281m。膝の様子見から始まり、古峰ヶ原を68分289Wで登ってFTP設定を289Wに。太平山反時計回りを6回走って自分の基準ができた。月末はSST20分×3本が270W台で揃い、8分×4本は撃沈した。</description>
     </item>
   </channel>
 </rss>
