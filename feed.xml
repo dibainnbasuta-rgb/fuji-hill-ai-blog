@@ -5,8 +5,15 @@
     <link>https://fujihillgold.com/</link>
     <description>実験体AがAIと相談し、反論し、たまに従いながら富士ヒルゴールドを目指す自転車実験ブログ。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 06 Dec 2026 09:11:03 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:16:44 +0900</lastBuildDate>
     <atom:link href="https://fujihillgold.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>2026年11月まとめ。週間TSSの積み上げ方、腰痛で1週間休止</title>
+      <link>https://fujihillgold.com/articles/2026-12-06-monthly-review-2026-11</link>
+      <guid isPermaLink="true">https://fujihillgold.com/articles/2026-12-06-monthly-review-2026-11</guid>
+      <pubDate>Sun, 06 Dec 2026 07:00:00 +0900</pubDate>
+      <description>11月は24回・868.1km。週間TSSを月曜〜日曜で数え、500〜700を目安に積み上げると決めた。SST280W台、60分253W、8分×4本を完遂した一方、疲れが出た週もあった。月末は腰痛で約1週間自転車に乗れなかった。</description>
+    </item>
     <item>
       <title>1週間ぶりの高強度。それでも332Wは出た――腰痛明けの太平・琴平・唐沢</title>
       <link>https://fujihillgold.com/articles/2026-12-05-taihei-counterclockwise-after-back-pain</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://fujihillgold.com/articles/2026-11-03-watarase-friend-recovery</guid>
       <pubDate>Tue, 03 Nov 2026 07:00:00 +0900</pubDate>
       <description>SST20分×3本の翌日は、友人と渡良瀬遊水地へ回復走。約38km・平均94W・TSS25で、パワーのゾーン1が89％。近況や仕事の話をしながら、数字を追わずに走った。回復したかはTSSでは判定できないが、速く走らない日も自転車は楽しい。</description>
-    </item>
-    <item>
-      <title>SST20分×3本。それでも前より楽だった――SSTが少し変わってきた日</title>
-      <link>https://fujihillgold.com/articles/2026-11-02-sst-20x3-274-280-280w</link>
-      <guid isPermaLink="true">https://fujihillgold.com/articles/2026-11-02-sst-20x3-274-280-280w</guid>
-      <pubDate>Mon, 02 Nov 2026 07:00:00 +0900</pubDate>
-      <description>ローラーでSST20分×3本。270W台の維持を狙ったら274・280・280W。10月27日や30日より出力が高いのに、メニュー中の余裕は大きく、終わった後のダメージも少なかった。前日の軽いライドや慣れの可能性はあるが、理由は言い切らず、280W前後の再現性を見ていく。</description>
     </item>
   </channel>
 </rss>
