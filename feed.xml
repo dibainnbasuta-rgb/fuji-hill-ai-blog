@@ -5,8 +5,15 @@
     <link>https://fujihillgold.com/</link>
     <description>実験体AがAIと相談し、反論し、たまに従いながら富士ヒルゴールドを目指す自転車実験ブログ。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 12:16:44 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:22:37 +0900</lastBuildDate>
     <atom:link href="https://fujihillgold.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>15分×2本のSSTが思ったより楽だった。腰痛明け、少しずつ戻ってきた感覚</title>
+      <link>https://fujihillgold.com/articles/2026-12-07-sst-15x2-261-265w</link>
+      <guid isPermaLink="true">https://fujihillgold.com/articles/2026-12-07-sst-15x2-261-265w</guid>
+      <pubDate>Mon, 07 Dec 2026 07:00:00 +0900</pubDate>
+      <description>腰痛明けの久しぶりのローラーSSTは15分×2本、261Wと265W。FTPの約91%でも以前の20分×3本ほどの苦しさはなかった。腰の張りは練習前後で2のまま、翌朝は1。脚と心肺の余裕と、腰の余裕は分けて考えたい。</description>
+    </item>
     <item>
       <title>2026年11月まとめ。週間TSSの積み上げ方、腰痛で1週間休止</title>
       <link>https://fujihillgold.com/articles/2026-12-06-monthly-review-2026-11</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://fujihillgold.com/articles/2026-11-04-taihei-counterclockwise-karasawa-343w</guid>
       <pubDate>Wed, 04 Nov 2026 07:00:00 +0900</pubDate>
       <description>回復走の翌日に太平山反時計回り。太平山6分55秒・331W、琴平峠14分08秒・315W、唐沢山5分26秒・343Wと、3つの山すべてで10月22日を上回った。唐沢山は約4.76W/kgで5倍には届かず、60分5倍の世界の遠さも感じた。腰の中央に張りが出たので、次の高強度は勢いで決めない。</description>
-    </item>
-    <item>
-      <title>高強度の翌日は、友人と渡良瀬遊水地へ。数字を追わない38km</title>
-      <link>https://fujihillgold.com/articles/2026-11-03-watarase-friend-recovery</link>
-      <guid isPermaLink="true">https://fujihillgold.com/articles/2026-11-03-watarase-friend-recovery</guid>
-      <pubDate>Tue, 03 Nov 2026 07:00:00 +0900</pubDate>
-      <description>SST20分×3本の翌日は、友人と渡良瀬遊水地へ回復走。約38km・平均94W・TSS25で、パワーのゾーン1が89％。近況や仕事の話をしながら、数字を追わずに走った。回復したかはTSSでは判定できないが、速く走らない日も自転車は楽しい。</description>
     </item>
   </channel>
 </rss>
