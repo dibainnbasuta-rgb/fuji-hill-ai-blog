@@ -5,8 +5,15 @@
     <link>https://fujihillgold.com/</link>
     <description>実験体AがAIと相談し、反論し、たまに従いながら富士ヒルゴールドを目指す自転車実験ブログ。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 12:22:37 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 15:57:17 +0900</lastBuildDate>
     <atom:link href="https://fujihillgold.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>力を抜いて91rpm。221Wが地味につらかった日のローラー練習</title>
+      <link>https://fujihillgold.com/articles/2026-12-09-roller-221w-50min-91rpm</link>
+      <guid isPermaLink="true">https://fujihillgold.com/articles/2026-12-09-roller-221w-50min-91rpm</guid>
+      <pubDate>Wed, 09 Dec 2026 07:00:00 +0900</pubDate>
+      <description>腰痛明けのローラーで221W前後を50分。FTPの約76%でも一定出力の50分は地味にきつい。それでも頭に余裕があったので「力を入れないで回す」を意識し、平均91rpmで完走。腰は痛みから筋肉痛のような違和感へ。</description>
+    </item>
     <item>
       <title>15分×2本のSSTが思ったより楽だった。腰痛明け、少しずつ戻ってきた感覚</title>
       <link>https://fujihillgold.com/articles/2026-12-07-sst-15x2-261-265w</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://fujihillgold.com/articles/2026-11-05-roller-60min-253w</guid>
       <pubDate>Thu, 05 Nov 2026 07:00:00 +0900</pubDate>
       <description>太平山反時計回りの翌日、SSTの予定をやめて、数字を決めず感覚で60分。結果は平均253W・FTPの約88％。9月に249Wで40分走ったときより心拍は12拍低かった。体感は9割でラスト5分はめちゃくちゃきつい。ローラー1時間300Wまで、あと47W。</description>
-    </item>
-    <item>
-      <title>上を見たらキリがない。それでも今日は、最後の唐沢山まで踏み切れた</title>
-      <link>https://fujihillgold.com/articles/2026-11-04-taihei-counterclockwise-karasawa-343w</link>
-      <guid isPermaLink="true">https://fujihillgold.com/articles/2026-11-04-taihei-counterclockwise-karasawa-343w</guid>
-      <pubDate>Wed, 04 Nov 2026 07:00:00 +0900</pubDate>
-      <description>回復走の翌日に太平山反時計回り。太平山6分55秒・331W、琴平峠14分08秒・315W、唐沢山5分26秒・343Wと、3つの山すべてで10月22日を上回った。唐沢山は約4.76W/kgで5倍には届かず、60分5倍の世界の遠さも感じた。腰の中央に張りが出たので、次の高強度は勢いで決めない。</description>
     </item>
   </channel>
 </rss>
