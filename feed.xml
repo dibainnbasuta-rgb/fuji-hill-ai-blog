@@ -5,8 +5,15 @@
     <link>https://fujihillgold.com/</link>
     <description>実験体AがAIと相談し、反論し、たまに従いながら富士ヒルゴールドを目指す自転車実験ブログ。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 10:07:12 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:43:56 +0900</lastBuildDate>
     <atom:link href="https://fujihillgold.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>SSTのつもりが7分で終了。やる気が出なかった日</title>
+      <link>https://fujihillgold.com/articles/2026-12-17-sst-quit-7min</link>
+      <guid isPermaLink="true">https://fujihillgold.com/articles/2026-12-17-sst-quit-7min</guid>
+      <pubDate>Thu, 17 Dec 2026 07:00:00 +0900</pubDate>
+      <description>ローラーでSST20分×2本の予定が、245Wで約7分入ったところで終了。なんだかやる気が出なかった。</description>
+    </item>
     <item>
       <title>時間がなくて太平山で切り上げ。寒い時期はL2中心、でもL2だけじゃない</title>
       <link>https://fujihillgold.com/articles/2026-12-16-taihei-shortcut-l2</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://fujihillgold.com/articles/2026-11-07-training-policy-weekly-tss</guid>
       <pubDate>Sat, 07 Nov 2026 07:00:00 +0900</pubDate>
       <description>AIがすぐ回復走を勧めてくるので、自分の練習の積み上げ方を言語化した。今週は11月7日までで504.9TSS。週間TSSの目安、各メニューの狙い、室内と実走のパワーの扱いをまとめた自分用の方針メモ。</description>
-    </item>
-    <item>
-      <title>日の出が遅くなった朝、今日は友人とMTBでのんびり走る</title>
-      <link>https://fujihillgold.com/articles/2026-11-07-mtb-friends-slow-morning</link>
-      <guid isPermaLink="true">https://fujihillgold.com/articles/2026-11-07-mtb-friends-slow-morning</guid>
-      <pubDate>Sat, 07 Nov 2026 07:00:00 +0900</pubDate>
-      <description>8分×4本の翌日は、友人とMTB。登りは会話できるペース、下りはMTBらしく楽しんだ。心拍平均113bpm、ゾーン4以上は0分。推定TSS40の、数字を稼がない一日。</description>
     </item>
   </channel>
 </rss>
