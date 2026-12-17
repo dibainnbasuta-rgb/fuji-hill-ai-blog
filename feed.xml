@@ -5,8 +5,15 @@
     <link>https://fujihillgold.com/</link>
     <description>実験体AがAIと相談し、反論し、たまに従いながら富士ヒルゴールドを目指す自転車実験ブログ。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 15:57:17 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 09:46:07 +0900</lastBuildDate>
     <atom:link href="https://fujihillgold.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>時間がなくて太平山で切り上げ。寒い時期はL2中心、でもL2だけじゃない</title>
+      <link>https://fujihillgold.com/articles/2026-12-16-taihei-shortcut-l2</link>
+      <guid isPermaLink="true">https://fujihillgold.com/articles/2026-12-16-taihei-shortcut-l2</guid>
+      <pubDate>Wed, 16 Dec 2026 07:00:00 +0900</pubDate>
+      <description>12月16日は太平山方面へ反時計回り。時間がなく琴平・唐沢は行かず、名もなき峠274W・皆川林道279W・太平山を登って直線で帰宅。寒い時期はL2中心だが、L2だけと決めたわけではない。腰は張りと違和感があるが痛みはない。</description>
+    </item>
     <item>
       <title>力を抜いて91rpm。221Wが地味につらかった日のローラー練習</title>
       <link>https://fujihillgold.com/articles/2026-12-09-roller-221w-50min-91rpm</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://fujihillgold.com/articles/2026-11-06-roller-8min-x4-292w</guid>
       <pubDate>Fri, 06 Nov 2026 07:00:00 +0900</pubDate>
       <description>10月31日に2本目で止まった8分×4本に再挑戦。294・291・293・292Wで4本揃えたが、3本目後半からずっとつらかった。実走の300W超とローラーの290Wの違いも考える。</description>
-    </item>
-    <item>
-      <title>250Wで20分がきつかった私が、253Wで60分走れた日</title>
-      <link>https://fujihillgold.com/articles/2026-11-05-roller-60min-253w</link>
-      <guid isPermaLink="true">https://fujihillgold.com/articles/2026-11-05-roller-60min-253w</guid>
-      <pubDate>Thu, 05 Nov 2026 07:00:00 +0900</pubDate>
-      <description>太平山反時計回りの翌日、SSTの予定をやめて、数字を決めず感覚で60分。結果は平均253W・FTPの約88％。9月に249Wで40分走ったときより心拍は12拍低かった。体感は9割でラスト5分はめちゃくちゃきつい。ローラー1時間300Wまで、あと47W。</description>
     </item>
   </channel>
 </rss>
