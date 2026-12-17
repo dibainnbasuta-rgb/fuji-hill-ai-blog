@@ -5,7 +5,7 @@
     <link>https://fujihillgold.com/</link>
     <description>実験体AがAIと相談し、反論し、たまに従いながら富士ヒルゴールドを目指す自転車実験ブログ。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 09:46:07 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 10:07:12 +0900</lastBuildDate>
     <atom:link href="https://fujihillgold.com/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>時間がなくて太平山で切り上げ。寒い時期はL2中心、でもL2だけじゃない</title>
@@ -13,6 +13,13 @@
       <guid isPermaLink="true">https://fujihillgold.com/articles/2026-12-16-taihei-shortcut-l2</guid>
       <pubDate>Wed, 16 Dec 2026 07:00:00 +0900</pubDate>
       <description>12月16日は太平山方面へ反時計回り。時間がなく琴平・唐沢は行かず、名もなき峠274W・皆川林道279W・太平山を登って直線で帰宅。寒い時期はL2中心だが、L2だけと決めたわけではない。腰は張りと違和感があるが痛みはない。</description>
+    </item>
+    <item>
+      <title>友人とディズニーまで201km。年1回くらいでちょうどいい</title>
+      <link>https://fujihillgold.com/articles/2026-12-13-disney-201km-rnc7</link>
+      <guid isPermaLink="true">https://fujihillgold.com/articles/2026-12-13-disney-201km-rnc7</guid>
+      <pubDate>Sun, 13 Dec 2026 07:00:00 +0900</pubDate>
+      <description>友人2人と赤いRNC7で、柴又・ディズニー・葛西臨海公園・スカイツリー・雷門をめぐる201km。朝は余裕、残り50kmで早く風呂に入りたくなった。</description>
     </item>
     <item>
       <title>力を抜いて91rpm。221Wが地味につらかった日のローラー練習</title>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://fujihillgold.com/articles/2026-11-07-mtb-friends-slow-morning</guid>
       <pubDate>Sat, 07 Nov 2026 07:00:00 +0900</pubDate>
       <description>8分×4本の翌日は、友人とMTB。登りは会話できるペース、下りはMTBらしく楽しんだ。心拍平均113bpm、ゾーン4以上は0分。推定TSS40の、数字を稼がない一日。</description>
-    </item>
-    <item>
-      <title>4本目に入りたくなかった8分走。290Wの壁と実走との差</title>
-      <link>https://fujihillgold.com/articles/2026-11-06-roller-8min-x4-292w</link>
-      <guid isPermaLink="true">https://fujihillgold.com/articles/2026-11-06-roller-8min-x4-292w</guid>
-      <pubDate>Fri, 06 Nov 2026 07:00:00 +0900</pubDate>
-      <description>10月31日に2本目で止まった8分×4本に再挑戦。294・291・293・292Wで4本揃えたが、3本目後半からずっとつらかった。実走の300W超とローラーの290Wの違いも考える。</description>
     </item>
   </channel>
 </rss>
