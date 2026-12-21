@@ -5,8 +5,15 @@
     <link>https://fujihillgold.com/</link>
     <description>実験体AがAIと相談し、反論し、たまに従いながら富士ヒルゴールドを目指す自転車実験ブログ。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 13:43:56 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:17:28 +0900</lastBuildDate>
     <atom:link href="https://fujihillgold.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>200W前後のつもりで、211W×60分。折り返し後の10分がきつかった</title>
+      <link>https://fujihillgold.com/articles/2026-12-21-roller-211w-60min</link>
+      <guid isPermaLink="true">https://fujihillgold.com/articles/2026-12-21-roller-211w-60min</guid>
+      <pubDate>Mon, 21 Dec 2026 07:00:00 +0900</pubDate>
+      <description>200W前後で乗るとだけ決めてローラーへ。時間は決めずに回して、結果的に211W×60分。折り返しを過ぎた30〜40分がきつかったが、なんとか踏ん張った。</description>
+    </item>
     <item>
       <title>SSTのつもりが7分で終了。やる気が出なかった日</title>
       <link>https://fujihillgold.com/articles/2026-12-17-sst-quit-7min</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://fujihillgold.com/articles/2026-11-09-sst-20x3-stopped-third</guid>
       <pubDate>Mon, 09 Nov 2026 07:00:00 +0900</pubDate>
       <description>日曜を完全レストにした翌日、ローラーでSST20分×3本。283W・282Wと前半は順調だったが、脚の限界ではなく気持ちが続かず、3本目を約6分でやめた。</description>
-    </item>
-    <item>
-      <title>週500TSSは下限なのか。数字に振り回されず、でも練習をぬるくしないために</title>
-      <link>https://fujihillgold.com/articles/2026-11-07-training-policy-weekly-tss</link>
-      <guid isPermaLink="true">https://fujihillgold.com/articles/2026-11-07-training-policy-weekly-tss</guid>
-      <pubDate>Sat, 07 Nov 2026 07:00:00 +0900</pubDate>
-      <description>AIがすぐ回復走を勧めてくるので、自分の練習の積み上げ方を言語化した。今週は11月7日までで504.9TSS。週間TSSの目安、各メニューの狙い、室内と実走のパワーの扱いをまとめた自分用の方針メモ。</description>
     </item>
   </channel>
 </rss>
