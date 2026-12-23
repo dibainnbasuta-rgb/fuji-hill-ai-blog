@@ -5,8 +5,15 @@
     <link>https://fujihillgold.com/</link>
     <description>実験体AがAIと相談し、反論し、たまに従いながら富士ヒルゴールドを目指す自転車実験ブログ。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 21 Dec 2026 21:17:28 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:02:40 +0900</lastBuildDate>
     <atom:link href="https://fujihillgold.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>渡良瀬遊水地で96rpmと85rpmを走り比べ。どちらも244Wだった</title>
+      <link>https://fujihillgold.com/articles/2026-12-23-watarase-cadence-244w</link>
+      <guid isPermaLink="true">https://fujihillgold.com/articles/2026-12-23-watarase-cadence-244w</guid>
+      <pubDate>Wed, 23 Dec 2026 07:00:00 +0900</pubDate>
+      <description>渡良瀬遊水地をぐるぐる回りながら、ギアとケイデンスを変えて踏んでみた。96rpmでも85rpmでも244W、心拍も同じ。ラスト1周は自由に走って257W。</description>
+    </item>
     <item>
       <title>200W前後のつもりで、211W×60分。折り返し後の10分がきつかった</title>
       <link>https://fujihillgold.com/articles/2026-12-21-roller-211w-60min</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://fujihillgold.com/articles/2026-11-11-karasawa-gorby-5x5-winter</guid>
       <pubDate>Wed, 11 Nov 2026 07:00:00 +0900</pubDate>
       <description>最低気温4℃の唐沢で5分走×5本。318〜334Wで平均327W、5本目は約5分50秒まで334Wを維持。脚はそこまで辛くなく、なぜか心拍も上がらなかった。</description>
-    </item>
-    <item>
-      <title>脚は残っていた。でも、3本目をやめた。――完全レスト明けのSST</title>
-      <link>https://fujihillgold.com/articles/2026-11-09-sst-20x3-stopped-third</link>
-      <guid isPermaLink="true">https://fujihillgold.com/articles/2026-11-09-sst-20x3-stopped-third</guid>
-      <pubDate>Mon, 09 Nov 2026 07:00:00 +0900</pubDate>
-      <description>日曜を完全レストにした翌日、ローラーでSST20分×3本。283W・282Wと前半は順調だったが、脚の限界ではなく気持ちが続かず、3本目を約6分でやめた。</description>
     </item>
   </channel>
 </rss>
