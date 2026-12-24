@@ -5,8 +5,15 @@
     <link>https://fujihillgold.com/</link>
     <description>実験体AがAIと相談し、反論し、たまに従いながら富士ヒルゴールドを目指す自転車実験ブログ。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 13:11:51 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:24:15 +0900</lastBuildDate>
     <atom:link href="https://fujihillgold.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>動画をやめて音楽だけにしたら、40分からパワーが上がった。201W×60分</title>
+      <link>https://fujihillgold.com/articles/2026-12-24-roller-201w-60min-music</link>
+      <guid isPermaLink="true">https://fujihillgold.com/articles/2026-12-24-roller-201w-60min-music</guid>
+      <pubDate>Thu, 24 Dec 2026 07:00:00 +0900</pubDate>
+      <description>12月24日のローラー練習。YouTubeを見ながらの201W×60分が結構大変だった。40分くらいで音楽だけに切り替えたら、そこからパワーが上がった。</description>
+    </item>
     <item>
       <title>冬の練習の方向性を模索中。ベース中心で、高強度は週1回くらい入れたい</title>
       <link>https://fujihillgold.com/articles/2026-12-23-winter-training-policy</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://fujihillgold.com/articles/2026-11-13-taihei-counterclockwise-feel-vs-numbers</guid>
       <pubDate>Fri, 13 Nov 2026 07:00:00 +0900</pubDate>
       <description>唐沢5分走、ローラー220W×60分に続く3日目に太平山反時計回り。脚は重くないのに思ったほど踏めない。それでも太平山321W・琴平峠296W・唐沢山326W、TSS144.5。11月4日より3つとも10〜19W低く、感覚と数字の両方を記録した日。</description>
-    </item>
-    <item>
-      <title>唐沢5分走の翌日、ローラーで220Wを1時間。いつものベース走を淡々と</title>
-      <link>https://fujihillgold.com/articles/2026-11-12-roller-base-60min-220w</link>
-      <guid isPermaLink="true">https://fujihillgold.com/articles/2026-11-12-roller-base-60min-220w</guid>
-      <pubDate>Thu, 12 Nov 2026 07:00:00 +0900</pubDate>
-      <description>唐沢5分×5本の翌日は、ローラーでいつものベース走。60分を平均220W・NP221Wでほぼ一定に。AIは「180〜200Wで十分」と慎重だったが、220Wは私の以前からのベースだ。</description>
     </item>
   </channel>
 </rss>
