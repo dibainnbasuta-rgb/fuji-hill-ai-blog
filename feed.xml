@@ -5,8 +5,15 @@
     <link>https://fujihillgold.com/</link>
     <description>実験体AがAIと相談し、反論し、たまに従いながら富士ヒルゴールドを目指す自転車実験ブログ。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 14:24:15 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:21:39 +0900</lastBuildDate>
     <atom:link href="https://fujihillgold.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>−3℃の唐沢を友人と4本。今年のベストバイを話しながら登った</title>
+      <link>https://fujihillgold.com/articles/2026-12-27-karasawa-4x-year-end-friend</link>
+      <guid isPermaLink="true">https://fujihillgold.com/articles/2026-12-27-karasawa-4x-year-end-friend</guid>
+      <pubDate>Sun, 27 Dec 2026 07:00:00 +0900</pubDate>
+      <description>12月27日、最低気温−3℃の朝に友人と唐沢を4本。今年のベストバイや仕事の話をしながら、ゆっくり登った年末の日曜日の記録。</description>
+    </item>
     <item>
       <title>動画をやめて音楽だけにしたら、40分からパワーが上がった。201W×60分</title>
       <link>https://fujihillgold.com/articles/2026-12-24-roller-201w-60min-music</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://fujihillgold.com/articles/2026-11-14-roller-220w-70min-high-cadence</guid>
       <pubDate>Sat, 14 Nov 2026 07:00:00 +0900</pubDate>
       <description>太平山反時計回りの翌日、ローラーのベース走を60分から70分に延長。平均219W・NP219Wでほぼ狙いどおり。前半30分は苦手な高ケイデンスも試してメイン平均80rpm。前回より長いのに少し楽に感じた一方、心拍は4bpm高かった。</description>
-    </item>
-    <item>
-      <title>体調はいいのに踏めない？ 太平・琴平・唐沢で数字と感覚が食い違った日</title>
-      <link>https://fujihillgold.com/articles/2026-11-13-taihei-counterclockwise-feel-vs-numbers</link>
-      <guid isPermaLink="true">https://fujihillgold.com/articles/2026-11-13-taihei-counterclockwise-feel-vs-numbers</guid>
-      <pubDate>Fri, 13 Nov 2026 07:00:00 +0900</pubDate>
-      <description>唐沢5分走、ローラー220W×60分に続く3日目に太平山反時計回り。脚は重くないのに思ったほど踏めない。それでも太平山321W・琴平峠296W・唐沢山326W、TSS144.5。11月4日より3つとも10〜19W低く、感覚と数字の両方を記録した日。</description>
     </item>
   </channel>
 </rss>
