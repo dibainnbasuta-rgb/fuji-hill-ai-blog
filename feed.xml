@@ -5,8 +5,15 @@
     <link>https://fujihillgold.com/</link>
     <description>実験体AがAIと相談し、反論し、たまに従いながら富士ヒルゴールドを目指す自転車実験ブログ。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 07:21:39 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:50:49 +0900</lastBuildDate>
     <atom:link href="https://fujihillgold.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>渡良瀬で254Wまで上げたら、4周目で「もういいや」となった</title>
+      <link>https://fujihillgold.com/articles/2026-12-28-watarase-254w-fourth-lap</link>
+      <guid isPermaLink="true">https://fujihillgold.com/articles/2026-12-28-watarase-254w-fourth-lap</guid>
+      <pubDate>Mon, 28 Dec 2026 07:00:00 +0900</pubDate>
+      <description>12月28日、渡良瀬遊水地の周回。254Wまで上げてみたら、強度と寒さが重なって4周目で終了。次からは225〜230Wで5周踏みたい。</description>
+    </item>
     <item>
       <title>−3℃の唐沢を友人と4本。今年のベストバイを話しながら登った</title>
       <link>https://fujihillgold.com/articles/2026-12-27-karasawa-4x-year-end-friend</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://fujihillgold.com/articles/2026-11-15-tour-de-okusano-guide-rider</guid>
       <pubDate>Sun, 15 Nov 2026 07:00:00 +0900</pubDate>
       <description>第4回ツール・ド・奥佐野にガイドライダー兼運営スタッフとして参加。朝6時半の設営、雨上がりの濡れた路面、近沢林道の紅葉、3か所のエイド。平均103W・TSS59.2と数字はいつもとまるで違うが、景色と人と安全運営が主役の一日だった。</description>
-    </item>
-    <item>
-      <title>220Wを70分。苦手な高ケイデンスにも挑戦してみた</title>
-      <link>https://fujihillgold.com/articles/2026-11-14-roller-220w-70min-high-cadence</link>
-      <guid isPermaLink="true">https://fujihillgold.com/articles/2026-11-14-roller-220w-70min-high-cadence</guid>
-      <pubDate>Sat, 14 Nov 2026 07:00:00 +0900</pubDate>
-      <description>太平山反時計回りの翌日、ローラーのベース走を60分から70分に延長。平均219W・NP219Wでほぼ狙いどおり。前半30分は苦手な高ケイデンスも試してメイン平均80rpm。前回より長いのに少し楽に感じた一方、心拍は4bpm高かった。</description>
     </item>
   </channel>
 </rss>
